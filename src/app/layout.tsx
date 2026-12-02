@@ -56,8 +56,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     name: SITE.name,
     description: SITE.description,
     url: SITE.url,
-    telephone: SITE.phoneHref,
-    email: SITE.email,
     image: `${SITE.url}/images/og-image.jpg`,
     logo: `${SITE.url}/images/og-image.jpg`,
     address: {

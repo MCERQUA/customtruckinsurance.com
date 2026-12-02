@@ -137,7 +137,7 @@ export const COPY = {
     phonePlaceholder: "(512) 555-0100",
     messagePlaceholder:
       "Truck year, make, model, modification list, lift height, aftermarket parts value, current insurer, show or display use, intended value, loss history, or anything else that helps us quote accurately…",
-    errorMessage: "Something went wrong. Please call us at 844-967-5247 or try again.",
+    errorMessage: "Something went wrong. Please try again.",
     trustNicheTitle: "Built for custom trucks",
     trustNicheDesc: "Agreed value policies written for modified trucks — not generic auto coverage.",
   },
@@ -145,7 +145,7 @@ export const COPY = {
     h1Lead: "Let's talk about your",
     h1Highlight: "custom truck coverage",
     lead: "Questions, a quote, or a claim — reach a person who understands custom and modified trucks, not a queue.",
-    errorMessage: "Something went wrong. Please call us at 844-967-5247.",
+    errorMessage: "Something went wrong. Please try again.",
   },
   coveragePage: {
     metaTitle: "Custom Truck Insurance — National Coverage, All 50 States",

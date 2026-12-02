@@ -2,11 +2,8 @@ export const SITE = {
   name: "Custom Truck Insurance",
   domain: "customtruckinsurance.com",
   url: "https://customtruckinsurance.com",
-  phone: "844-967-5247",
-  email: "josh@contractorschoiceagency.com",
   npn: "8608479",
   legalName: "Contractors Choice Agency, LLC",
-  phoneHref: "tel:+18449675247",
   hours: "Mon–Fri 8 am–6 pm (Arizona time)",
   description:
     "Specialized insurance for custom and modified trucks — lifted builds, aftermarket upgrades, agreed value coverage, and custom parts protection. Licensed all 50 states. 15-minute quotes.",
